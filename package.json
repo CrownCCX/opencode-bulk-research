@@ -1,0 +1,39 @@
+{
+  "name": "opencode-crawler",
+  "version": "0.3.2",
+  "type": "module",
+  "description": "Fast web fetch + bulk research plugin for OpenCode: instant single searches/fetches and parallel crawls of hundreds of URLs, results in workspace files.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "web-crawler",
+    "scraper",
+    "bulk-search",
+    "research"
+  ],
+  "license": "MIT",
+  "author": "Crown <hawaiianmakana08@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CrownCCX/opencode-bulk-research.git"
+  },
+  "homepage": "https://github.com/CrownCCX/opencode-bulk-research#readme",
+  "bugs": {
+    "url": "https://github.com/CrownCCX/opencode-bulk-research/issues"
+  },
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "core.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
